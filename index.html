@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Bilingual setup help, troubleshooting, and contact information for NewFileKit on macOS.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#4c36d6">
+  <title>NewFileKit Support | 使用支援</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="index.html" aria-label="NewFileKit Support home">
+        <span class="brand-mark" aria-hidden="true"><span>&nbsp;</span></span>
+        <span>NewFileKit</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a aria-current="page" href="index.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="#english" lang="en">English</a>
+        <a href="#traditional-chinese" lang="zh-Hant">繁體中文</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero shell" aria-labelledby="support-title">
+      <div class="hero-copy">
+        <p class="eyebrow">NewFileKit Support</p>
+        <h1 id="support-title">Create the right file in the right folder.</h1>
+        <p class="lede">Set up Finder access, organize templates with Folder Profiles, and recover when macOS asks for permission again.</p>
+        <div class="hero-actions">
+          <a class="button" href="#setup">Start setup</a>
+          <a class="text-link" href="https://github.com/isaac-ys-lin/NewFileKit-support/issues">Open a support issue</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="profile-card profile-card-back"></div>
+        <div class="profile-card profile-card-middle"></div>
+        <div class="profile-card profile-card-front">
+          <span>&nbsp;</span><span>&nbsp;</span><span>&nbsp;</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="fact-strip" aria-label="Product facts">
+      <div class="shell fact-grid">
+        <div><strong>macOS 14+</strong><span>Designed for Finder</span></div>
+        <div><strong>Local by default</strong><span>No account or analytics</span></div>
+        <div><strong>One purchase</strong><span>No subscription or in-app purchase</span></div>
+      </div>
+    </section>
+
+    <article id="english" class="language-section shell" lang="en" aria-labelledby="english-title">
+      <header class="section-heading">
+        <p class="eyebrow">English</p>
+        <h2 id="english-title">Set up NewFileKit</h2>
+        <p>Setup is complete only after NewFileKit creates a real file in an authorized folder.</p>
+      </header>
+
+      <ol id="setup" class="steps" aria-label="Setup steps">
+        <li>
+          <span class="step-number">1</span>
+          <div><h3>Enable the Finder extension</h3><p>Open Overview in NewFileKit and choose Enable or Manage beside Finder Extension. macOS opens the correct extension settings.</p></div>
+        </li>
+        <li>
+          <span class="step-number">2</span>
+          <div><h3>Authorize a folder</h3><p>Open Folders, add Home or a narrower folder, then select that exact folder when macOS asks for access. A green status means NewFileKit can create files there.</p></div>
+        </li>
+        <li>
+          <span class="step-number">3</span>
+          <div><h3>Run Test Create</h3><p>Return to Overview, choose Test Create, select an authorized destination and a template, then create a file. The setup row turns green only after creation and settings are both saved.</p></div>
+        </li>
+        <li>
+          <span class="step-number">4</span>
+          <div><h3>Add Folder Profiles when useful</h3><p>A profile gives one folder an ordered template list. It changes the menu, not folder access, so the folder must still be authorized in Folders.</p></div>
+        </li>
+      </ol>
+
+      <section class="content-section" aria-labelledby="faq-en-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">FAQ</p>
+          <h2 id="faq-en-title">Common questions</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>The New File menu does not appear in Finder. What should I check?</summary>
+            <p>Confirm that Finder Extension and Folder Access are green in Overview. The destination must be inside an authorized managed folder. If you just enabled the extension, return to Finder and try again.</p>
+          </details>
+          <details>
+            <summary>Why does a Folder Profile show the global menu?</summary>
+            <p>A profile with no valid selected templates falls back to the global menu. Open Profiles, select at least one available template, and arrange the order you want.</p>
+          </details>
+          <details>
+            <summary>How do I use NewFileKit in iCloud Drive or another provider folder?</summary>
+            <p>Authorize the provider folder if Finder allows the normal extension menu. When that route is unavailable, select a folder or file and choose Quick Actions, then New File with NewFileKit. The Share extension provides another local fallback. If a file is selected, macOS may ask you to authorize its exact parent folder before NewFileKit creates a sibling file.</p>
+          </details>
+          <details>
+            <summary>Why did macOS ask for folder access again?</summary>
+            <p>The saved authorization may be missing, stale, or no longer valid. Open Folders and choose Authorize or Repair beside the affected folder, then select that same folder in the system picker.</p>
+          </details>
+          <details>
+            <summary>Where are my files and settings stored?</summary>
+            <p>Files are created in the destination you choose. Settings, folder authorizations, imported templates, and local diagnostics remain on the Mac in NewFileKit's App Group container. See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="contact-card" aria-labelledby="contact-en-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-en-title">Still need help?</h2>
+          <p>Open a GitHub issue with the macOS version, the affected folder type, and the exact message shown by NewFileKit. Do not include private file contents or sensitive paths.</p>
+        </div>
+        <a class="button" href="https://github.com/isaac-ys-lin/NewFileKit-support/issues">Open support issues</a>
+      </section>
+    </article>
+
+    <div class="language-divider shell" role="separator" aria-hidden="true"></div>
+
+    <article id="traditional-chinese" class="language-section shell" lang="zh-Hant" aria-labelledby="zh-title">
+      <header class="section-heading">
+        <p class="eyebrow">繁體中文</p>
+        <h2 id="zh-title">設定 NewFileKit</h2>
+        <p>NewFileKit 必須在已授權的資料夾實際建立檔案，才會完成初始設定。</p>
+      </header>
+
+      <ol class="steps" aria-label="設定步驟">
+        <li>
+          <span class="step-number">1</span>
+          <div><h3>啟用 Finder 延伸功能</h3><p>在 NewFileKit 的「概覽」中，找到 Finder 延伸功能，按下「啟用」或「管理」。macOS 會開啟正確的延伸功能設定。</p></div>
+        </li>
+        <li>
+          <span class="step-number">2</span>
+          <div><h3>授權資料夾</h3><p>開啟「資料夾」，加入個人專屬目錄或範圍較小的資料夾。macOS 要求存取權時，請選取完全相同的資料夾。狀態顯示綠色後，NewFileKit 才能在裡面建立檔案。</p></div>
+        </li>
+        <li>
+          <span class="step-number">3</span>
+          <div><h3>執行「測試建立」</h3><p>回到「概覽」，按下「測試建立」，選擇已授權的目的地與範本，再建立一個檔案。檔案建立成功且設定完成儲存後，這一列才會變成綠色。</p></div>
+        </li>
+        <li>
+          <span class="step-number">4</span>
+          <div><h3>視需要加入「資料夾設定檔」</h3><p>設定檔可以替特定資料夾安排專屬的範本清單與順序。設定檔只調整選單，不會授予存取權，因此仍須在「資料夾」中完成授權。</p></div>
+        </li>
+      </ol>
+
+      <section class="content-section" aria-labelledby="faq-zh-title">
+        <div class="section-heading compact">
+          <p class="eyebrow">常見問題</p>
+          <h2 id="faq-zh-title">快速排除問題</h2>
+        </div>
+        <div class="faq-list">
+          <details>
+            <summary>Finder 沒有顯示「新增檔案」選單，該檢查什麼？</summary>
+            <p>先確認「概覽」中的 Finder 延伸功能與資料夾存取權都呈現綠色。目的地必須位於已授權的受管理資料夾內。若剛啟用延伸功能，請回到 Finder 再試一次。</p>
+          </details>
+          <details>
+            <summary>為什麼資料夾設定檔仍顯示全域選單？</summary>
+            <p>如果設定檔沒有任何有效範本，NewFileKit 會改用全域選單。請開啟「設定檔」，至少選取一個可用範本，再調整成需要的順序。</p>
+          </details>
+          <details>
+            <summary>如何在 iCloud Drive 或其他雲端供應商資料夾使用？</summary>
+            <p>若 Finder 可以顯示一般延伸功能選單，請先授權該供應商資料夾。若無法使用這條路徑，請選取資料夾或檔案，開啟「快速動作」，再選擇「使用 NewFileKit 新增檔案」。也可以使用分享延伸功能作為另一個本機備援方式。選取檔案時，macOS 可能會要求授權檔案所在的資料夾，才能在旁邊建立新檔案。</p>
+          </details>
+          <details>
+            <summary>為什麼 macOS 再次要求資料夾存取權？</summary>
+            <p>原本儲存的授權可能遺失、過期或已失效。請開啟「資料夾」，在受影響的項目旁按下「授權」或「修復」，再於系統選擇器中選取相同的資料夾。</p>
+          </details>
+          <details>
+            <summary>檔案與設定會儲存在哪裡？</summary>
+            <p>檔案會建立在指定的目的地。設定、資料夾授權、匯入的範本與本機診斷紀錄會保留在 Mac 上的 NewFileKit App Group 容器中。詳情請參閱<a href="privacy.html" lang="zh-Hant">隱私權政策</a>。</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="contact-card" aria-labelledby="contact-zh-title">
+        <div>
+          <p class="eyebrow">聯絡支援</p>
+          <h2 id="contact-zh-title">還需要協助嗎？</h2>
+          <p>請在 GitHub Issue 中提供 macOS 版本、發生問題的資料夾類型，以及 NewFileKit 顯示的完整訊息。請勿附上私人檔案內容或敏感路徑。</p>
+        </div>
+        <a class="button" href="https://github.com/isaac-ys-lin/NewFileKit-support/issues">前往支援 Issues</a>
+      </section>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <p>© 2026 Yi-Sung Lin. NewFileKit for macOS.</p>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
